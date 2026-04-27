@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Database folders (never push data directly to github!)
+chroma_db/
+
+# Secrets and keys
+.env
+
+# The secret learning guide you requested
+secret_learning_guide.md
+
+# Document folders (protect your private files!)
+data/
