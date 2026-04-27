@@ -14,7 +14,7 @@ You must have the following installed on your machine:
 - Python 3
 - The `uv` package manager (or standard `pip` inside a virtual environment).
 - [Ollama](https://ollama.com/) installed and running locally.
-- The `phi3` model downloaded via Ollama (`ollama pull phi3`).
+- The `llama3` model downloaded via Ollama (`ollama pull llama3`).
 
 ### 2. Installation
 Run these commands in your terminal to set up the environment:
